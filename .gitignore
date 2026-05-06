@@ -1,0 +1,7 @@
+# Claude Code internal
+.claude/
+.superpowers/
+
+# OS
+Thumbs.db
+Desktop.ini
